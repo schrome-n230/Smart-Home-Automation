@@ -52,12 +52,12 @@ Refer to the folders in this repository for:
 
 ## Author
 
-## Author
+
 
 **Shourya Chary**
 
 GitHub: [@schrome-n230](https://github.com/schrome-n230)
-
+LinkedIn: (https://www.linkedin.com/in/shourya-c-33bab4316/)
 ---
 
 **Technologies:** NodeMCU ESP8266 | Arduino IDE | Sensors | Embedded Systems | IoT
